@@ -1,0 +1,4 @@
+file,score,semantic_similarity,jd_skills,resume_skills,skill_overlap_count
+sample_resume.txt,48.3,0.5481,"['aws', 'azure', 'cloud', 'docker', 'machine learning', 'python', 'python developer', 'software engineer', 'sql']","['abc corp\neducation', 'b.tech', 'machine learning', 'nlp', 'python']",2
+sample_resume1.docx,48.3,0.5481,"['aws', 'azure', 'cloud', 'docker', 'machine learning', 'python', 'python developer', 'software engineer', 'sql']","['abc corp\neducation', 'b.tech', 'machine learning', 'nlp', 'python']",2
+sample_resume2.pdf,48.3,0.5481,"['aws', 'azure', 'cloud', 'docker', 'machine learning', 'python', 'python developer', 'software engineer', 'sql']","['abc corp\neducation', 'b.tech', 'machine learning', 'nlp', 'python']",2
